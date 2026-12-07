@@ -1,0 +1,20 @@
+{
+  "name": "tdl_xoa_driver",
+  "package": "tdl-xoa-driver",
+  "version": "1.0.0",
+  "title": "مكتبة tdl_xoa_driver — مكتبة xoa_driver للغة APL للغة APL",
+  "description": "مكتبة xoa_driver للغة APL. كلمات عربية للغة APL تلف حزمة xoa_driver.",
+  "entry": "tdl_xoa_driver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tdl-xoa-driver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tdl_xoa_driver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tdl_xoa_driver"
+}
